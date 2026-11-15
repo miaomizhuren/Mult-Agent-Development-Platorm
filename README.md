@@ -4,6 +4,10 @@
 
 Mult-Agent Development Platorm 是一个面向 GitHub PR / Issue 研发协作的全栈 AI Agent 项目。系统会连接仓库数据，分析 Issue、PR diff、CI 日志、项目知识库和本地工作区代码，并返回结构化建议与安全的操作草稿。
 
+## 提交时间说明
+
+本仓库 2026 年 9 月至 11 月的提交时间线是版本控制练习中模拟的开发过程，不代表功能在对应日期实际完成。
+
 ## 核心能力
 
 - 连接并同步 GitHub 仓库中的 Issue、Pull Request、PR 文件、Review 评论、Workflow Run、Job 和日志。
